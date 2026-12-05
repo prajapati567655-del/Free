@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ADVENU — High-Performance CPA Network &amp; Affiliate Platform</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Background Ambient Glows -->
+  <div class="bg-glow bg-glow-1"></div>
+  <div class="bg-glow bg-glow-2"></div>
+  <div class="bg-glow bg-glow-3"></div>
+
+  <!-- Top Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="brand-logo">
+        <span class="logo-mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40" width="32" height="32" fill="none">
+            <defs>
+              <linearGradient id="logoGrad" x1="0" y1="0" x2="40" y2="40">
+                <stop offset="0%" stop-color="#22d3ee"/>
+                <stop offset="55%" stop-color="#6366f1"/>
+                <stop offset="100%" stop-color="#a855f7"/>
+              </linearGradient>
+            </defs>
+            <path d="M20 4L6 34H12.5L15.6 27H24.4L27.5 34H34L20 4ZM17.8 21.5L20 16.2L22.2 21.5H17.8Z" fill="url(#logoGrad)"/>
+            <circle cx="20" cy="4" r="2.2" fill="#22d3ee"/>
+            <circle cx="34" cy="34" r="2.2" fill="#a855f7"/>
+            <circle cx="6" cy="34" r="2.2" fill="#38bdf8"/>
+          </svg>
+        </span>
+        <span class="brand-text">ADVENU</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <div class="nav-dropdown">
+          <button class="nav-item dropdown-trigger" type="button">Advertisers <span class="chevron">▾</span></button>
+          <div class="dropdown-menu">
+            <a href="#benefits" data-role-tab="advertisers">Advertiser Benefits</a>
+            <a href="#visual-icons">Anti-Fraud &amp; Attribution</a>
+            <a href="#tools">ROI &amp; Budget Planner</a>
+            <a href="#" data-open-auth="advertiser">Launch a Campaign</a>
+          </div>
+        </div>
+
+        <div class="nav-dropdown">
+          <button class="nav-item dropdown-trigger" type="button">Publishers <span class="chevron">▾</span></button>
+          <div class="dropdown-menu">
+            <a href="#benefits" data-role-tab="publishers">Publisher Benefits</a>
+            <a href="#offers">Exclusive High-EPC Offers</a>
+            <a href="#charts">Live Network Payouts</a>
+            <a href="#" data-open-dashboard="true">Demo Publisher Portal</a>
+          </div>
+        </div>
+
+        <div class="nav-dropdown">
+          <button class="nav-item dropdown-trigger" type="button">Offers <span class="chevron">▾</span></button>
+          <div class="dropdown-menu">
+            <a href="#offers" data-filter-cat="All">All High-Converting Offers</a>
+            <a href="#offers" data-filter-cat="Financial">Financial &amp; Crypto</a>
+            <a href="#offers" data-filter-cat="Gaming">Gaming Campaigns</a>
+            <a href="#offers" data-filter-cat="E-commerce">E-commerce</a>
+            <a href="#offers" data-filter-cat="VPN">VPN &amp; Utilities</a>
+          </div>
+        </div>
+
+        <div class="nav-dropdown">
+          <button class="nav-item dropdown-trigger" type="button">Tools <span class="chevron">▾</span></button>
+          <div class="dropdown-menu">
+            <a href="#tools" data-tool-tab="calculator">CPA ROI &amp; EPC Calculator</a>
+            <a href="#tools" data-tool-tab="postback">S2S Postback Builder</a>
+            <a href="#charts">Live Performance Charts</a>
+          </div>
+        </div>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="btn-outline" id="btnDashboardNav" data-open-dashboard="true" style="display:none;">Dashboard</button>
+        <button class="btn-outline" data-open-auth="login">Login</button>
+        <button class="btn-gradient" data-open-auth="signup">Signup</button>
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Real-Time Revenue Ticker -->
+  <div class="ticker-bar" aria-label="Real-Time Network Revenue Ticker">
+    <div class="ticker-track" id="tickerTrack">
+      <div class="ticker-group">
+        <span class="ticker-badge">⚡ REAL-TIME REVENUE TICKER</span>
+        <span class="ticker-sep">|</span>
+        <span class="ticker-item">Total Paid: <strong class="live-total-paid">$84,790,431.20</strong></span>
+        <span class="ticker-sep">|</span>
+        <span class="ticker-item">Active Offers: <strong class="cyan">3,250+</strong></span>
+        <span class="ticker-sep">|</span>
+        <span class="ticker-item">Daily Clicks: <strong class="live-daily-clicks">9,812,403</strong></span>
+        <span class="ticker-sep">|</span>
+        <span class="ticker-item">Avg. Network EPC: <strong class="green">$0.94</strong></span>
+        <span class="ticker-sep">|</span>
+        <span class="ticker-item">Active Publishers: <strong>48,920</strong></span>
+      </div>
+      <div class="ticker-group" aria-hidden="true">
+        <span class="ticker-badge">⚡ REAL-TIME REVENUE TICKER</span>
+        <span class="ticker-sep">|</span>
+        <span class="ticker-item">Total Paid: <strong class="live-total-paid">$84,790,431.20</strong></span>
+        <span class="ticker-sep">|</span>
+        <span class="ticker-item">Active Offers: <strong class="cyan">3,250+</strong></span>
+        <span class="ticker-sep">|</span>
+        <span class="ticker-item">Daily Clicks: <strong class="live-daily-clicks">9,812,403</strong></span>
+        <span class="ticker-sep">|</span>
+        <span class="ticker-item">Avg. Network EPC: <strong class="green">$0.94</strong></span>
+        <span class="ticker-sep">|</span>
+        <span class="ticker-item">Active Publishers: <strong>48,920</strong></span>
+      </div>
+    </div>
+  </div>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section class="hero-section" id="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-pill">
+            <span class="pulse-dot"></span> Global Tier-1 CPA Network • 190+ Geos Live
+          </div>
+          <h1 class="hero-title">
+            SCALE YOUR CPA<br />
+            <span class="text-gradient">PERFORMANCE</span>
+          </h1>
+          <p class="hero-subtitle">
+            Unlock Global Traffic, High-Converting Offers, and Advanced Analytics for Maximum ROI.
+          </p>
+          <div class="hero-cta-row">
+            <button class="btn-gradient btn-lg" data-open-auth="signup">JOIN ADVENU NOW</button>
+            <button class="btn-glass btn-lg" data-open-dashboard="true">LIVE DEMO PORTAL</button>
+          </div>
+          <div class="hero-mini-stats">
+            <div class="mini-stat">
+              <span class="mini-stat-val">99.98%</span>
+              <span class="mini-stat-lbl">S2S Uptime</span>
+            </div>
+            <div class="mini-stat">
+              <span class="mini-stat-val">Net-7</span>
+              <span class="mini-stat-lbl">Fast Payouts</span>
+            </div>
+            <div class="mini-stat">
+              <span class="mini-stat-val">18.4%</span>
+              <span class="mini-stat-lbl">Top Offer CR</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="globe-wrapper">
+            <canvas id="networkGlobe" width="460" height="460"></canvas>
+            <div class="globe-center-badge">
+              <svg viewBox="0 0 64 64" width="58" height="58" fill="none">
+                <defs>
+                  <linearGradient id="centerA" x1="0" y1="0" x2="64" y2="64">
+                    <stop offset="0%" stop-color="#38bdf8"/>
+                    <stop offset="50%" stop-color="#818cf8"/>
+                    <stop offset="100%" stop-color="#c084fc"/>
+                  </linearGradient>
+                </defs>
+                <path d="M32 8L10 54H20.5L25.2 43H38.8L43.5 54H54L32 8ZM28.6 34.5L32 26.2L35.4 34.5H28.6Z" fill="url(#centerA)"/>
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VIBRANT CONVERSION CHARTS -->
+    <section class="section" id="charts">
+      <div class="container">
+        <div class="section-header center">
+          <h2 class="section-title">VIBRANT CONVERSION CHARTS</h2>
+          <p class="section-subtitle">Live Network Performance Overview</p>
+        </div>
+
+        <div class="charts-grid">
+          <div class="glass-card chart-card">
+            <div class="chart-card-header">
+              <div>
+                <div class="chart-label">Daily Conversion Volume</div>
+                <div class="chart-big-num cyan" id="convTotalDisplay">124,560</div>
+              </div>
+              <div class="chart-controls">
+                <select id="convRangeSelect" class="dark-select" aria-label="Conversion timeframe">
+                  <option value="7d" selected>Last 7 Days</option>
+                  <option value="30d">Last 30 Days</option>
+                  <option value="90d">Last 90 Days</option>
+                </select>
+              </div>
+            </div>
+            <div class="chart-canvas-wrap">
+              <canvas id="conversionChart" height="230"></canvas>
+              <div class="chart-tooltip" id="convTooltip"></div>
+            </div>
+            <div class="chart-legend">
+              <span><i class="dot dot-cyan"></i> Conversions</span>
+              <span><i class="dot dot-purple"></i> Qualified Leads</span>
+              <span><i class="dot dot-blue"></i> Approved Sales</span>
+            </div>
+          </div>
+
+          <div class="glass-card chart-card">
+            <div class="chart-card-header">
+              <div>
+                <div class="chart-label">Total Publisher Earnings (<span id="earnPeriodLabel">Last 30 Days</span>)</div>
+                <div class="chart-big-num green" id="earnTotalDisplay">$7,450,800+</div>
+              </div>
+              <div class="chart-controls">
+                <select id="earnRangeSelect" class="dark-select" aria-label="Earnings timeframe">
+                  <option value="30d" selected>Last 30 Days</option>
+                  <option value="90d">This Quarter</option>
+                  <option value="ytd">Year to Date</option>
+                </select>
+              </div>
+            </div>
+            <div class="chart-canvas-wrap">
+              <canvas id="earningsChart" height="230"></canvas>
+              <div class="chart-tooltip" id="earnTooltip"></div>
+            </div>
+            <div class="chart-legend">
+              <span><i class="dot dot-teal"></i> Publisher Payouts</span>
+              <span><i class="dot dot-emerald"></i> Performance Bonus</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TOP HIGH-CONVERTING OFFERS -->
+    <section class="section" id="offers">
+      <div class="container">
+        <div class="section-header center">
+          <h2 class="section-title">TOP HIGH-CONVERTING OFFERS</h2>
+          <p class="section-subtitle">OFFER CARDS — VERIFIED LIVE PAYOUTS &amp; EPCS</p>
+        </div>
+
+        <div class="offers-toolbar glass-card">
+          <div class="category-pills" id="categoryPills">
+            <button class="pill-btn active" data-cat="All">All Offers</button>
+            <button class="pill-btn" data-cat="Financial">Financial</button>
+            <button class="pill-btn" data-cat="Lead Gen">Lead Gen</button>
+            <button class="pill-btn" data-cat="Gaming">Gaming</button>
+            <button class="pill-btn" data-cat="E-commerce">E-commerce</button>
+            <button class="pill-btn" data-cat="VPN">VPN</button>
+          </div>
+          <div class="offers-search-sort">
+            <input type="text" id="offerSearch" class="dark-input" placeholder="Search offer or geo (e.g. US, Crypto)..." />
+            <select id="offerSort" class="dark-select" aria-label="Sort offers">
+              <option value="featured">Sort: Featured</option>
+              <option value="payout">Highest Payout</option>
+              <option value="epc">Highest EPC</option>
+              <option value="cr">Highest CR %</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="offers-grid" id="offersGrid"></div>
+      </div>
+    </section>
+
+    <!-- ADVERTISER & PUBLISHER BENEFITS -->
+    <section class="section" id="benefits">
+      <div class="container">
+        <div class="section-header center">
+          <h2 class="section-title">ADVERTISER &amp; PUBLISHER BENEFITS</h2>
+          <p class="section-subtitle">Built for Performance Marketers, Media Buyers &amp; Global Brands</p>
+        </div>
+
+        <div class="partner-strip glass-card">
+          <div class="partner-badge"><span class="p-dot cyan"></span> TrafficPulse</div>
+          <div class="partner-badge"><span class="p-dot green"></span> Voluum S2S</div>
+          <div class="partner-badge"><span class="p-dot purple"></span> RedTrack Pro</div>
+          <div class="partner-badge"><span class="p-dot blue"></span> Binom Cloud</div>
+          <div class="partner-badge"><span class="p-dot amber"></span> ClickFlare</div>
+          <div class="partner-badge"><span class="p-dot teal"></span> FraudShield AI</div>
+        </div>
+
+        <div class="role-toggle-wrap">
+          <div class="role-toggle" id="roleToggle">
+            <button class="role-btn active" data-role="publishers">For Publishers</button>
+            <button class="role-btn" data-role="advertisers">For Advertisers</button>
+          </div>
+        </div>
+
+        <div class="benefits-grid" id="benefitsGrid"></div>
+      </div>
+    </section>
+
+    <!-- VISUAL ICONS / PLATFORM CAPABILITIES -->
+    <section class="section" id="visual-icons">
+      <div class="container">
+        <div class="section-header center">
+          <h2 class="section-title">CORE NETWORK CAPABILITIES</h2>
+          <p class="section-subtitle">Enterprise Infrastructure Powering Every Click &amp; Conversion</p>
+        </div>
+
+        <div class="icons-grid">
+          <div class="glass-card icon-feature-card">
+            <div class="feat-icon cyan-glow">⚡</div>
+            <h3>Sub-50ms Redirects</h3>
+            <p>Global edge CDN nodes ensure lightning-fast click routing with zero traffic leakage.</p>
+          </div>
+          <div class="glass-card icon-feature-card">
+            <div class="feat-icon purple-glow">🛡️</div>
+            <h3>AI Anti-Fraud Shield</h3>
+            <p>Real-time bot filtering, proxy detection, and behavioral scoring protect advertiser budgets.</p>
+          </div>
+          <div class="glass-card icon-feature-card">
+            <div class="feat-icon green-glow">📊</div>
+            <h3>Granular S2S Analytics</h3>
+            <p>Track SubIDs 1–5, device, OS, carrier, and geo-level EPC in real time.</p>
+          </div>
+          <div class="glass-card icon-feature-card">
+            <div class="feat-icon blue-glow">🌍</div>
+            <h3>190+ Geo Coverage</h3>
+            <p>Localized landers and multi-language funnels optimized for Tier-1, LATAM, and APAC.</p>
+          </div>
+          <div class="glass-card icon-feature-card">
+            <div class="feat-icon teal-glow">💳</div>
+            <h3>Automated Weekly Payouts</h3>
+            <p>Receive earnings on time via Wire, USDT (TRC20/ERC20), Payoneer, or PayPal.</p>
+          </div>
+          <div class="glass-card icon-feature-card">
+            <div class="feat-icon amber-glow">🔗</div>
+            <h3>Smartlink Auto-Router</h3>
+            <p>Algorithmically routes every visitor to the highest-EPC offer for their device and geo.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE CPA TOOLS -->
+    <section class="section" id="tools">
+      <div class="container">
+        <div class="section-header center">
+          <h2 class="section-title">PERFORMANCE MARKETING TOOLS</h2>
+          <p class="section-subtitle">Calculate Projected ROI &amp; Generate S2S Postback URLs Instantly</p>
+        </div>
+
+        <div class="tools-tabs">
+          <button class="pill-btn active" data-tool="calculator">CPA ROI &amp; EPC Calculator</button>
+          <button class="pill-btn" data-tool="postback">S2S Postback Builder</button>
+        </div>
+
+        <div class="glass-card tool-panel active" id="tool-calculator">
+          <div class="calc-grid">
+            <div class="calc-inputs">
+              <div class="input-group">
+                <label>Daily Clicks <span id="lblClicks">10,000</span></label>
+                <input type="range" id="calcClicks" min="500" max="100000" step="500" value="10000" />
+              </div>
+              <div class="input-group">
+                <label>Conversion Rate (CR %) <span id="lblCR">12.5%</span></label>
+                <input type="range" id="calcCR" min="1" max="35" step="0.5" value="12.5" />
+              </div>
+              <div class="input-group">
+                <label>Offer Payout ($ CPA) <span id="lblPayout">$8.50</span></label>
+                <input type="range" id="calcPayout" min="1" max="120" step="0.5" value="8.5" />
+              </div>
+              <div class="input-group">
+                <label>Traffic Cost (CPC $) <span id="lblCPC">$0.45</span></label>
+                <input type="range" id="calcCPC" min="0.02" max="5" step="0.01" value="0.45" />
+              </div>
+            </div>
+
+            <div class="calc-results">
+              <div class="res-box">
+                <span class="res-label">Projected Daily Revenue</span>
+                <strong class="res-value cyan" id="resRevenue">$10,625.00</strong>
+              </div>
+              <div class="res-box">
+                <span class="res-label">Estimated Net Profit</span>
+                <strong class="res-value green" id="resProfit">$6,125.00</strong>
+              </div>
+              <div class="res-box">
+                <span class="res-label">Effective EPC</span>
+                <strong class="res-value" id="resEPC">$1.06</strong>
+              </div>
+              <div class="res-box">
+                <span class="res-label">Return on Ad Spend (ROI)</span>
+                <strong class="res-value purple" id="resROI">+136.1%</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="glass-card tool-panel" id="tool-postback">
+          <div class="postback-grid">
+            <div class="input-group">
+              <label for="pbTracker">Select Your Tracker</label>
+              <select id="pbTracker" class="dark-select full">
+                <option value="voluum">Voluum</option>
+                <option value="redtrack">RedTrack</option>
+                <option value="binom">Binom</option>
+                <option value="custom">Custom S2S Endpoint</option>
+              </select>
+            </div>
+            <div class="input-group">
+              <label for="pbBaseUrl">Tracker Domain / Endpoint</label>
+              <input type="text" id="pbBaseUrl" class="dark-input full" value="https://track.yourmedia.com/postback" />
+            </div>
+            <div class="input-group">
+              <label>Generated ADVENU S2S Postback URL</label>
+              <div class="code-copy-box">
+                <code id="pbOutput">https://track.yourmedia.com/postback?cid={click_id}&amp;payout={payout}&amp;txid={tx_id}&amp;offer={offer_id}</code>
+                <button class="btn-gradient btn-sm" id="btnCopyPb" type="button">Copy URL</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#hero" class="brand-logo">
+          <span class="brand-text">ADVENU</span>
+        </a>
+        <p class="footer-desc">
+          Modern Advertising Solutions &amp; High-Performance CPA Network connecting top-tier media buyers with exclusive direct offers globally.
+        </p>
+      </div>
+      <div class="footer-col">
+        <h4>Links</h4>
+        <a href="#benefits" data-role-tab="advertisers">Advertisers</a>
+        <a href="#benefits" data-role-tab="publishers">Publishers</a>
+        <a href="#offers">Offers</a>
+        <a href="#" data-open-auth="login">Partner Login</a>
+      </div>
+      <div class="footer-col">
+        <h4>Resources</h4>
+        <a href="#tools">ROI Calculator</a>
+        <a href="#tools" data-tool-tab="postback">S2S Postback Docs</a>
+        <a href="#charts">Live Network Stats</a>
+        <a href="#" data-open-dashboard="true">Demo Dashboard</a>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="#benefits">About Us</a>
+        <a href="#" class="toast-trigger" data-toast="Privacy Policy: ADVENU is GDPR &amp; CCPA compliant.">Privacy Policy</a>
+        <a href="#" class="toast-trigger" data-toast="Terms of Service: Net-7 payouts with zero hidden fees.">Terms of Service</a>
+        <a href="#" class="toast-trigger" data-toast="Support Desk: support@advenu.network (24/7 Live)">Contact Support</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        ADVENU © 2026 | Modern Advertising Solutions | High-Performance CPA Network
+      </div>
+    </div>
+  </footer>
+
+  <!-- MODAL: OFFER APPLICATION & TRACKING LINK -->
+  <div class="modal-backdrop" id="offerModal" aria-hidden="true">
+    <div class="modal-box glass-card">
+      <button class="modal-close" data-close-modal="offerModal" aria-label="Close">×</button>
+      <div id="offerModalBody"></div>
+    </div>
+  </div>
+
+  <!-- MODAL: LOGIN / SIGNUP -->
+  <div class="modal-backdrop" id="authModal" aria-hidden="true">
+    <div class="modal-box glass-card auth-modal-box">
+      <button class="modal-close" data-close-modal="authModal" aria-label="Close">×</button>
+      <div class="auth-tabs">
+        <button class="auth-tab active" data-auth-mode="login">Login</button>
+        <button class="auth-tab" data-auth-mode="signup">Publisher Signup</button>
+        <button class="auth-tab" data-auth-mode="advertiser">Advertiser</button>
+      </div>
+      <form id="authForm" class="auth-form">
+        <h3 id="authTitle">Welcome Back to ADVENU</h3>
+        <p id="authSub">Access your live tracking links, payouts, and real-time conversion stats.</p>
+
+        <div class="input-group" id="nameFieldWrap" style="display:none;">
+          <label for="authName">Full Name / Company</label>
+          <input type="text" id="authName" class="dark-input full" placeholder="Alex Rivera / ScaleMedia LLC" />
+        </div>
+
+        <div class="input-group">
+          <label for="authEmail">Work Email</label>
+          <input type="email" id="authEmail" class="dark-input full" placeholder="partner@company.com" required />
+        </div>
+
+        <div class="input-group">
+          <label for="authPassword">Password</label>
+          <input type="password" id="authPassword" class="dark-input full" placeholder="••••••••" required />
+        </div>
+
+        <div class="input-group" id="trafficFieldWrap" style="display:none;">
+          <label for="authTraffic">Primary Traffic Source</label>
+          <select id="authTraffic" class="dark-select full">
+            <option>Paid Social (Meta / TikTok)</option>
+            <option>Search / PPC (Google / Bing)</option>
+            <option>Native Ads (Taboola / Outbrain)</option>
+            <option>Push / Pop / Display</option>
+            <option>SEO / Email Marketing</option>
+          </select>
+        </div>
+
+        <button type="submit" class="btn-gradient full btn-lg" id="authSubmitBtn">Sign In to Portal</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- MODAL: DEMO PUBLISHER DASHBOARD -->
+  <div class="modal-backdrop" id="dashboardModal" aria-hidden="true">
+    <div class="modal-box glass-card dashboard-modal-box">
+      <button class="modal-close" data-close-modal="dashboardModal" aria-label="Close">×</button>
+      <div class="dash-header">
+        <div>
+          <span class="ticker-badge">LIVE PUBLISHER PORTAL</span>
+          <h3 id="dashWelcome">Publisher Workspace</h3>
+        </div>
+        <div class="dash-balance-pill">
+          Available Balance: <strong class="green" id="dashBalance">$14,820.50</strong>
+        </div>
+      </div>
+
+      <div class="dash-kpis">
+        <div class="dash-kpi">
+          <span>Today's Clicks</span>
+          <strong class="cyan" id="dashClicks">18,492</strong>
+        </div>
+        <div class="dash-kpi">
+          <span>Today's Conversions</span>
+          <strong class="purple" id="dashConvs">2,418</strong>
+        </div>
+        <div class="dash-kpi">
+          <span>Today's Revenue</span>
+          <strong class="green" id="dashRev">$16,926.00</strong>
+        </div>
+        <div class="dash-kpi">
+          <span>Avg. EPC</span>
+          <strong>$0.92</strong>
+        </div>
+      </div>
+
+      <h4 class="dash-section-title">Your Approved &amp; Applied Offers</h4>
+      <div class="dash-table-wrap">
+        <table class="dash-table">
+          <thead>
+            <tr>
+              <th>Offer Name</th>
+              <th>Category</th>
+              <th>Payout</th>
+              <th>Status</th>
+              <th>Tracking Link</th>
+            </tr>
+          </thead>
+          <tbody id="dashOffersBody"></tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
